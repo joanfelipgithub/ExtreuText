@@ -1,0 +1,6 @@
+node_modules/
+*.pdf
+*.docx
+*.txt
+temp_page_*.png
+.DS_Store
